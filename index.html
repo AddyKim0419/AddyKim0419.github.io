@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adrian Studio — Kotlin/Spring Boot Production Playbooks</title>
+<meta name="description" content="Digital playbooks for Kotlin/Spring Boot backend engineers: N+1, Kafka duplicates, slow queries, Redis idempotency, incident response. By Addy (Kim BeomSeog).">
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: #1a1a2e; background: #fafafa; line-height: 1.6; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  header { margin-bottom: 40px; }
+  .brand { font-size: 15px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6c5ce7; margin: 0 0 12px; }
+  h1 { font-size: 34px; line-height: 1.25; margin: 0 0 14px; }
+  .lede { font-size: 17px; color: #444; margin: 0; }
+  .card { background: #fff; border: 1px solid #e6e6ef; border-radius: 14px; padding: 28px; margin-bottom: 22px; box-shadow: 0 2px 10px rgba(20,20,60,0.04); }
+  .card h2 { font-size: 22px; margin: 0 0 8px; line-height: 1.35; }
+  .card .meta { color: #666; font-size: 14px; margin: 0 0 14px; }
+  .card p { margin: 0 0 14px; }
+  .chapters { color: #333; font-size: 15px; margin: 0 0 18px; }
+  .price-row { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+  .price { font-size: 26px; font-weight: 800; }
+  .price small { font-size: 14px; font-weight: 500; color: #666; }
+  .buy { display: inline-block; background: #6c5ce7; color: #fff; text-decoration: none; font-weight: 700; padding: 12px 26px; border-radius: 10px; }
+  .buy:hover { background: #5a4bd1; }
+  .note { font-size: 14px; color: #666; margin-top: 12px; }
+  .free { background: #f3f1ff; border: 1px solid #ddd6ff; border-radius: 14px; padding: 22px 28px; margin-bottom: 22px; }
+  .free h2 { font-size: 18px; margin: 0 0 6px; }
+  .free p { margin: 0 0 10px; }
+  footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #e6e6ef; color: #555; font-size: 14px; }
+  footer a { color: #6c5ce7; text-decoration: none; margin-right: 16px; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="brand">Adrian Studio</p>
+    <h1>Kotlin/Spring Boot production playbooks</h1>
+    <p class="lede">Hands-on PDF playbooks for the problems that only show up in production — N+1 queries, Kafka duplicates, and slow queries. Every chapter follows symptom → diagnosis → fix → checklist, with copy-pasteable Kotlin/Spring Boot code. By Addy (Kim BeomSeog), a Kotlin/Spring Boot backend engineer.</p>
+  </header>
+
+  <section class="card">
+    <h2>Kotlin/Spring Boot 실전 운영 플레이북 — N+1, Kafka 중복, 느린 조회를 잡는 법</h2>
+    <p class="meta">한국어판 · 25페이지 PDF 전자책 · 즉시 다운로드</p>
+    <p>Spring Boot 서비스를 운영하다 실제로 터지는 세 가지 문제 — N+1, Kafka 중복, 느린 조회 — 를 한 권에 정리했습니다. Redis 캐시와 멱등키 패턴, 장애 대응, 최소한의 테스트·배포 구성까지 포함합니다.</p>
+    <p class="chapters">챕터: 0. 다섯 가지 공통 원칙 · 1. N+1 · 2. Kafka 중복 · 3. 느린 조회 · 4. Redis 캐시와 멱등키 · 5. 장애 대응 · 6. 테스트와 배포 · 부록 A. 통합 체크리스트 · 부록 B. 용어집</p>
+    <div class="price-row">
+      <span class="price">₩29,000 <small>일회성 구매</small></span>
+      <a class="buy" href="https://adrianstudio3.gumroad.com/l/vcorza">구매하기</a>
+    </div>
+    <p class="note">없는 숫자나 고객 사례를 지어내지 않았습니다. 모든 숫자는 1 + N 같은 정의에서 오거나 예시라고 표시했습니다.</p>
+  </section>
+
+  <section class="card">
+    <h2>Kotlin/Spring Boot Production Playbook — Fixing N+1, Kafka Duplicates, and Slow Queries</h2>
+    <p class="meta">English edition · 26-page PDF ebook · instant download</p>
+    <p>A hands-on playbook for three problems that actually blow up when you run a Spring Boot service — N+1, Kafka duplication, and slow queries. Plus Redis cache and idempotency-key patterns, incident response, and a minimal testing and deployment setup, in one book.</p>
+    <p class="chapters">Chapters: 0. Five shared principles · 1. N+1 · 2. Kafka duplication · 3. Slow queries · 4. Redis cache and idempotency keys · 5. Incident response · 6. Testing and deployment · Appendix A. Combined checklist · Appendix B. Glossary</p>
+    <div class="price-row">
+      <span class="price">$21 <small>one-time purchase</small></span>
+      <a class="buy" href="https://adrianstudio3.gumroad.com/l/efeojl">Buy now</a>
+    </div>
+    <p class="note">No invented numbers, reviews, or customer stories — every number comes from definitions like 1 + N or is labeled as an example. The Korean and English editions are separate products; buying one does not include the other.</p>
+  </section>
+
+  <section class="free">
+    <h2>Free sample skills</h2>
+    <p>Three sample Claude Code / Codex skills from the upcoming AI-Ready Kotlin/Spring Boot Starter — an N+1 detector, an outbox checklist, and a Kafka consumer reviewer. Free download, and it joins the starter waitlist.</p>
+    <p><a href="https://adrianstudio3.gumroad.com/l/dbtsyg">Get the free sample skills</a></p>
+  </section>
+
+  <footer>
+    <p>Seller: BeomSeog Kim, operating as Adrian Studio, Seoul, South Korea.<br>
+    Contact: <a href="mailto:dev.adrianstudio@gmail.com">dev.adrianstudio@gmail.com</a></p>
+    <p>
+      <a href="terms.html">Terms of Service</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="refund.html">Refund Policy</a>
+    </p>
+    <p>All products are digital downloads, delivered immediately after payment.</p>
+  </footer>
+</div>
+</body>
+</html>
